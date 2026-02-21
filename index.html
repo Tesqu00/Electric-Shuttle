@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="shortcut icon" href="assets/img/favicon.png" type="image/x-icon">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <title>Electric Shuttle</title>
+</head>
+<body>
+  <!--==================== HEADER ====================-->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#" class="nav__logo">
+        <img src="assets/img/favicon.png" alt="Blitz Logo" class="nav__logo-img">
+        Electric Shuttle
+      </a>
+      <div class="nav__menu" id="nav-menu">
+        <ul class="nav__list">
+          <li class="nav__item"><a href="#home" class="nav__link active-link">Start</a></li>
+          <li class="nav__item"><a href="#about" class="nav__link">Über uns</a></li>
+          <li class="nav__item"><a href="#vehicles" class="nav__link">Fahrzeuge</a></li>
+          <li class="nav__item"><a href="#book" class="nav__link">Buchen</a></li>
+        </ul>
+        <div class="nav__close" id="nav-close"><i class="ri-close-line"></i></div>
+      </div>
+      <div class="nav__toggle" id="nav-toggle"><i class="ri-menu-line"></i></div>
+    </nav>
+  </header>
+
+  <div class="taxi-stripe"></div>
+
+  <!--==================== MAIN ====================-->
+  <main class="main">
+    <!--==================== HERO ====================-->
+    <section class="section hero" id="home">
+      <div class="hero__container container grid">
+        <div class="hero__content">
+          <h1 class="hero__title">🚖 Electric Shuttle</h1>
+          <p class="hero__subtitle">100 % elektrisch. Modern. Umweltfreundlich.<br>Fahr smarter durch die Stadt.</p>
+          <a href="#book" class="button">Jetzt buchen</a>
+        </div>
+      </div>
+    </section>
+
+    <!--==================== WHY US ====================-->
+    <section class="section why" id="why">
+      <h2 class="section__title">Warum Electric Shuttle?</h2>
+      <div class="why__container container grid">
+        <div class="why__item">
+          <i class="ri-shield-check-line"></i>
+          <h3>Sicher & zuverlässig</h3>
+          <p>Professionelle Fahrer und geprüfte Fahrzeuge.</p>
+        </div>
+        <div class="why__item">
+          <i class="ri-flashlight-fill"></i>
+          <h3>Schnell vor Ort</h3>
+          <p>Unsere Shuttles sind in wenigen Minuten bei dir.</p>
+        </div>
+        <div class="why__item">
+          <i class="ri-leaf-line"></i>
+          <h3>100 % elektrisch</h3>
+          <p>Leise, emissionsfrei und zukunftssicher unterwegs.</p>
+        </div>
+      </div>
+    </section>
+
+    <!--==================== ÜBER UNS ====================-->
+    <section class="section about" id="about">
+      <div class="about__container container grid">
+        <div class="about__group">
+          <img src="assets/img/about.png" alt="" class="about__img">
+          <div class="about__card">
+            <h3 class="about__card-title">2.500+</h3>
+            <p class="about__card-description">Fahrten ohne Emissionen</p>
+          </div>
+        </div>
+        <div class="about__data">
+          <h2 class="section__title">Unser Antrieb</h2>
+          <p class="about__description">
+            Wir stehen für nachhaltige und moderne Mobilität in deiner Stadt. Unsere Elektro-Shuttles fahren leise, sauber und immer pünktlich.
+          </p>
+          <p class="about__description">
+            Mit einem wachsenden Fuhrpark und freundlichen Fahrern verbinden wir Komfort mit Technologie – für deine perfekte Fahrt.
+          </p>
+          <div class="about__details">
+            <h3 class="about__highlight">100 % Elektroflotte</h3>
+            <span class="about__subtext">Null Emissionen. Maximaler Stil.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--==================== FAHRZEUGE ====================-->
+    <section class="section" id="vehicles">
+      <h2 class="section__title">Unsere Fahrzeuge</h2>
+      <div class="vehicle__container container grid">
+        <div class="vehicle__card">
+          <img src="assets/img/Black_Y.png" alt="Model Y" class="vehicle__img">
+          <h3 class="vehicle__name">Tesla Model Y</h3>
+          <p class="vehicle__desc">Komfortabel für bis zu 4 Personen – sportlich & leise.</p>
+        </div>
+        <div class="vehicle__card">
+          <img src="assets/img/Tesla-Model-3.png" alt="Model 3" class="vehicle__img">
+          <h3 class="vehicle__name">Tesla Model 3</h3>
+          <p class="vehicle__desc">Dynamisch, elegant und 100 % elektrisch.</p>
+        </div>
+        <div class="vehicle__card">
+          <img src="assets/img/id-buzz.png" alt="ID Buzz" class="vehicle__img">
+          <h3 class="vehicle__name">VW ID Buzz</h3>
+          <p class="vehicle__desc">Viel Platz für Gruppen, Koffer & Kindersitze.</p>
+        </div>
+      </div>
+    </section>
+
+    <!--==================== BUCHUNG ====================-->
+    <section class="section" id="book">
+      <h2 class="section__title">Shuttle buchen</h2>
+      <div class="container booking-form" style="text-align: center; margin-top: 2rem;">
+        <a href="https://wa.me/491737828686?text=Hallo%2C%20ich%20m%C3%B6chte%20ein%20Elektro-Shuttle%20buchen.%20Hier%20sind%20meine%20Details%3A%0A-%20Abholort%3A%0A-%20Zielort%3A%0A-%20Datum%20und%20Uhrzeit%3A%0A-%20Anzahl%20der%20Personen%3A%0A-%20Fahrzeugwunsch%3A" 
+           target="_blank" class="button">
+          Jetzt über WhatsApp buchen
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!--==================== FOOTER ====================-->
+  <footer class="footer section">
+    <div class="footer__container container grid">
+      <div class="footer__content">
+        <a href="#" class="footer__logo">Electric Shuttle</a>
+        <p class="footer__description">
+          Wir bieten dir stilvolle Fahrten mit<br>100 % elektrischen Fahrzeugen.
+        </p>
+      </div>
+      <div class="footer__content">
+        <h3 class="footer__title">Information</h3>
+        <ul class="footer__links">
+          <li><a href="datenschutz.html" class="footer__link">Datenschutz</a></li>
+          <li><a href="impressum.html" class="footer__link">Impressum</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer__title">Kontakt</h3>
+        <ul class="footer__links">
+          <li><a href="tel:+491737828686" class="footer__link">📞 +49 173 7828686</a></li>
+          <li><a href="https://wa.me/491737828686" target="_blank" class="footer__link">💬 WhatsApp Chat</a></li>
+          <li><a href="mailto:info@electricshuttle.de" class="footer__link">✉️ info@electricshuttle.de</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#" class="scrollup" id="scroll-up"><i class="ri-arrow-up-line"></i></a>
+
+  <script src="assets/js/scrollreveal.min.js"></script>
+  <script src="assets/js/swiper-bundle.min.js"></script>
+  <script src="assets/js/mixitup.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
